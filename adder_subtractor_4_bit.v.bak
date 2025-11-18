@@ -1,0 +1,22 @@
+module adder_subtractor_4_bit(s,cout,a,b,cin);
+
+output [3:0]s;
+output cout;
+input [3:0]a,b;
+input cin;
+
+wire p,q,r,s;
+
+xor(p,b[0],cin);
+xor(q,b[1],cin);
+xor(r,b[2],cin);
+xor(s,b[3],cin);
+
+wire c1,c2,c3;
+fadd f0(s[0],c1,a[0],p,cin);
+fadd f1(s[1],c2,a[1],q,c1);
+fadd f2(s[2],c3,a[2],r,c2);
+fadd f3(s[3],cout,a[3],s,c3);
+
+endmodule
+

@@ -1,0 +1,69 @@
+C:/Users/USER/OneDrive/Desktop/2,1_file/updown_counter.v {1 {vlog -work work -stats=none C:/Users/USER/OneDrive/Desktop/2,1_file/updown_counter.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module jk_ff
+-- Compiling module updown_counter
+
+Top level modules:
+	updown_counter
+
+} {} {}} C:/Users/USER/OneDrive/Desktop/2,1_file/syn_c.v {0 {vlog -work work -stats=none C:/Users/USER/OneDrive/Desktop/2,1_file/syn_c.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module syn_counter
+** Error: (vlog-13069) C:/Users/USER/OneDrive/Desktop/2,1_file/syn_c.v(13): near ";": syntax error, unexpected ';', expecting ')' or ','.
+** Error: (vlog-13069) C:/Users/USER/OneDrive/Desktop/2,1_file/syn_c.v(16): near "or": syntax error, unexpected or, expecting ';' or ','.
+-- Compiling module ms_ff
+
+} {4.0 6.0} {}} C:/Users/USER/OneDrive/Desktop/2,1_file/jk_ff.v {1 {vlog -work work -stats=none C:/Users/USER/OneDrive/Desktop/2,1_file/jk_ff.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module rippleCounter
+-- Compiling module modcounterSim
+-- Compiling module jk_ff
+
+Top level modules:
+	modcounterSim
+
+} {} {}} C:/Users/USER/OneDrive/Desktop/2,1_file/excess_3to_bcd.v {1 {vlog -work work -stats=none C:/Users/USER/OneDrive/Desktop/2,1_file/excess_3to_bcd.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module excess_3to_bcd
+
+Top level modules:
+	excess_3to_bcd
+
+} {} {}} C:/Users/USER/OneDrive/Desktop/2,1_file/add4.v {1 {vlog -work work -stats=none C:/Users/USER/OneDrive/Desktop/2,1_file/add4.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module add4
+
+Top level modules:
+	add4
+
+} {} {}} C:/Users/USER/OneDrive/Desktop/2,1_file/syn.v {1 {vlog -work work -stats=none C:/Users/USER/OneDrive/Desktop/2,1_file/syn.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module jk_ff
+-- Compiling module syn
+
+Top level modules:
+	syn
+
+} {} {}} C:/Users/USER/OneDrive/Desktop/2,1_file/fadd.v {1 {vlog -work work -stats=none C:/Users/USER/OneDrive/Desktop/2,1_file/fadd.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module fadd
+
+Top level modules:
+	fadd
+
+} {} {}} C:/Users/USER/OneDrive/Desktop/2,1_file/bcd_to_excess_3.v {1 {vlog -work work -stats=none C:/Users/USER/OneDrive/Desktop/2,1_file/bcd_to_excess_3.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module bcd_to_excess_3
+
+Top level modules:
+	bcd_to_excess_3
+
+} {} {}} C:/Users/USER/OneDrive/Desktop/2,1_file/ripple_counter.v {1 {vlog -work work -stats=none C:/Users/USER/OneDrive/Desktop/2,1_file/ripple_counter.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module jk_ff
+-- Compiling module ripple_counter
+
+Top level modules:
+	ripple_counter
+
+} {} {}}

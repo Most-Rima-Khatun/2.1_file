@@ -1,0 +1,480 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vadd4
+!s110 1728397560
+!i10b 1
+!s100 6PR2ZB[zR7[1cVO5`XBh^0
+Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I7JKN2YaDdR=NNB[G8[AaI0
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dC:/Users/USER/OneDrive/Desktop/2,1_file
+w1727978971
+8C:/Users/USER/OneDrive/Desktop/2,1_file/add4.v
+FC:/Users/USER/OneDrive/Desktop/2,1_file/add4.v
+!i122 281
+Z3 L0 1 20
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1728397560.000000
+!s107 C:/Users/USER/OneDrive/Desktop/2,1_file/add4.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/2,1_file/add4.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+vbcd_to_excess_3
+Z8 !s110 1728397561
+!i10b 1
+!s100 N5ZcQ1XDO33Khka02_::R0
+R0
+INioH`gf_eF?D65aRnPT]S0
+R1
+R2
+w1727974407
+8C:/Users/USER/OneDrive/Desktop/2,1_file/bcd_to_excess_3.v
+FC:/Users/USER/OneDrive/Desktop/2,1_file/bcd_to_excess_3.v
+!i122 284
+Z9 L0 1 15
+R4
+r1
+!s85 0
+31
+Z10 !s108 1728397561.000000
+!s107 C:/Users/USER/OneDrive/Desktop/2,1_file/bcd_to_excess_3.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/2,1_file/bcd_to_excess_3.v|
+!i113 1
+R6
+R7
+vexcess_3to_bcd
+R8
+!i10b 1
+!s100 dSH;gGG:j^RD_:9j0ZRLD1
+R0
+I08AjLU]hU=o9HUdVX>>Y<2
+R1
+R2
+w1727973711
+8C:/Users/USER/OneDrive/Desktop/2,1_file/excess_3to_bcd.v
+FC:/Users/USER/OneDrive/Desktop/2,1_file/excess_3to_bcd.v
+!i122 283
+R9
+R4
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/USER/OneDrive/Desktop/2,1_file/excess_3to_bcd.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/2,1_file/excess_3to_bcd.v|
+!i113 1
+R6
+R7
+vfadd
+R8
+!i10b 1
+!s100 Q9RW^XFOaJUfOJdi8OMcB0
+R0
+IUaoJ]QV4VOUom[ohO7U9J3
+R1
+R2
+w1727763287
+8C:/Users/USER/OneDrive/Desktop/2,1_file/fadd.v
+FC:/Users/USER/OneDrive/Desktop/2,1_file/fadd.v
+!i122 282
+L0 1 13
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/USER/OneDrive/Desktop/2,1_file/fadd.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/2,1_file/fadd.v|
+!i113 1
+R6
+R7
+vFourBitsAdderSubtractor
+Z11 !s110 1727760694
+!i10b 1
+!s100 @:zNnVKd^``NjeAEDM>DQ2
+R0
+Ig^NGSdOX2<<jWT7:^VXIB1
+R1
+R2
+w1710087674
+Z12 8C:/Users/USER/OneDrive/Desktop/2,1_file/FourBitsAdderSubtractor.v
+Z13 FC:/Users/USER/OneDrive/Desktop/2,1_file/FourBitsAdderSubtractor.v
+!i122 80
+Z14 L0 1 18
+R4
+r1
+!s85 0
+31
+Z15 !s108 1727760694.000000
+Z16 !s107 C:/Users/USER/OneDrive/Desktop/2,1_file/FourBitsAdderSubtractor.v|
+Z17 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/2,1_file/FourBitsAdderSubtractor.v|
+!i113 1
+R6
+R7
+n@four@bits@adder@subtractor
+vFourBitsAdderSubtrator
+!s110 1708788400
+!i10b 1
+!s100 ]W1l_c5jm29j[nz8?kCjj3
+R0
+IKOj;=X;UcQ0IJ@8NAT;kj2
+R1
+R2
+w1708788396
+R12
+R13
+!i122 13
+L0 1 16
+R4
+r1
+!s85 0
+31
+!s108 1708788400.000000
+R16
+R17
+!i113 1
+R6
+R7
+n@four@bits@adder@subtrator
+vFullAdder
+Z18 !s110 1727760693
+!i10b 1
+!s100 <]CfCMk`Xme[nDMfJFh@82
+R0
+IK`I==el:Y`ehlcgJK2aSL1
+R1
+R2
+w1708786708
+8C:/Users/USER/OneDrive/Desktop/2,1_file/FullAdder.v
+FC:/Users/USER/OneDrive/Desktop/2,1_file/FullAdder.v
+!i122 78
+L0 1 7
+R4
+r1
+!s85 0
+31
+Z19 !s108 1727760693.000000
+!s107 C:/Users/USER/OneDrive/Desktop/2,1_file/FullAdder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/2,1_file/FullAdder.v|
+!i113 1
+R6
+R7
+n@full@adder
+vHalfAdder
+R18
+!i10b 1
+!s100 g@WJCzCZ4CEKli2i^3gmE0
+R0
+IH];]6_Kh3hLfkDR8BnnM02
+R1
+R2
+w1708786242
+8C:/Users/USER/OneDrive/Desktop/2,1_file/HalfAdder.v
+FC:/Users/USER/OneDrive/Desktop/2,1_file/HalfAdder.v
+!i122 77
+L0 1 6
+R4
+r1
+!s85 0
+31
+R19
+!s107 C:/Users/USER/OneDrive/Desktop/2,1_file/HalfAdder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/2,1_file/HalfAdder.v|
+!i113 1
+R6
+R7
+n@half@adder
+vjk_FF
+R8
+!i10b 1
+!s100 oIVOZ;l<zZ`oJ]fzDZ>5D2
+R0
+I`1jCL2@CIW`?EU^M5Mf1f0
+R1
+R2
+w1728397145
+Z20 8C:/Users/USER/OneDrive/Desktop/2,1_file/ripple_counter.v
+Z21 FC:/Users/USER/OneDrive/Desktop/2,1_file/ripple_counter.v
+!i122 286
+L0 1 19
+R4
+r1
+!s85 0
+31
+R10
+Z22 !s107 C:/Users/USER/OneDrive/Desktop/2,1_file/ripple_counter.v|
+Z23 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/2,1_file/ripple_counter.v|
+!i113 1
+R6
+R7
+njk_@f@f
+vjk_ff
+Z24 !s110 1728444220
+!i10b 1
+!s100 YT87:5TA?S9O<^eaj9mdS2
+R0
+IPMUb7X0QMcJC^FKQ_oHQc1
+R1
+R2
+Z25 w1728444214
+Z26 8C:/Users/USER/OneDrive/Desktop/2,1_file/updown_counter.v
+Z27 FC:/Users/USER/OneDrive/Desktop/2,1_file/updown_counter.v
+!i122 300
+R3
+R4
+r1
+!s85 0
+31
+Z28 !s108 1728444220.000000
+Z29 !s107 C:/Users/USER/OneDrive/Desktop/2,1_file/updown_counter.v|
+Z30 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/2,1_file/updown_counter.v|
+!i113 1
+R6
+R7
+vJKflipflop
+!s110 1727760521
+!i10b 1
+!s100 gDjGoh?^O`_z2KmFHn8ZY3
+R0
+ILhQIiM1o@;88B8:K2ZWNL1
+R1
+R2
+w1714063157
+8C:/Users/USER/OneDrive/Desktop/2,1_file/JKflipflop.v
+FC:/Users/USER/OneDrive/Desktop/2,1_file/JKflipflop.v
+!i122 72
+R14
+R4
+r1
+!s85 0
+31
+!s108 1727760521.000000
+!s107 C:/Users/USER/OneDrive/Desktop/2,1_file/JKflipflop.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/2,1_file/JKflipflop.v|
+!i113 1
+R6
+R7
+n@j@kflipflop
+vmodcounterSim
+Z31 !s110 1728405965
+!i10b 1
+!s100 AFe0WDz[[gV^Kk<e2oSmY1
+R0
+I0J7J?Mo[5T6NmbI=61dKE1
+R1
+R2
+Z32 w1728027929
+Z33 8C:/Users/USER/OneDrive/Desktop/2,1_file/jk_ff.v
+Z34 FC:/Users/USER/OneDrive/Desktop/2,1_file/jk_ff.v
+!i122 288
+L0 13 22
+R4
+r1
+!s85 0
+31
+Z35 !s108 1728405965.000000
+Z36 !s107 C:/Users/USER/OneDrive/Desktop/2,1_file/jk_ff.v|
+Z37 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/2,1_file/jk_ff.v|
+!i113 1
+R6
+R7
+nmodcounter@sim
+vms_ff
+!s110 1728442885
+!i10b 1
+!s100 @ba9@?C<VhIzd[@`kS>VK2
+R0
+IY6n^QeZMXmehin=77D5oP2
+R1
+R2
+w1728442880
+8C:/Users/USER/OneDrive/Desktop/2,1_file/syn_c.v
+FC:/Users/USER/OneDrive/Desktop/2,1_file/syn_c.v
+!i122 299
+L0 43 17
+R4
+r1
+!s85 0
+31
+!s108 1728442885.000000
+!s107 C:/Users/USER/OneDrive/Desktop/2,1_file/syn_c.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/2,1_file/syn_c.v|
+!i113 1
+R6
+R7
+vripple_counter
+!s110 1728405976
+!i10b 1
+!s100 TgimA93fD_U9CbzENWj3Q3
+R0
+Io`W[67Ym<6A^8X8jToPEW0
+R1
+R2
+w1728405841
+R20
+R21
+!i122 289
+L0 41 12
+R4
+r1
+!s85 0
+31
+!s108 1728405976.000000
+R22
+R23
+!i113 1
+R6
+R7
+vripple_sim
+!s110 1728393816
+!i10b 1
+!s100 MzmVQHn@cgaXhU_DPzoV[3
+R0
+IR`=lFaECio9_K7k47jmVN2
+R1
+R2
+w1728388946
+R20
+R21
+!i122 276
+L0 32 13
+R4
+r1
+!s85 0
+31
+!s108 1728393816.000000
+R22
+R23
+!i113 1
+R6
+R7
+vRippleAdder
+R11
+!i10b 1
+!s100 Qz[:UZI;9_M`;^f@>gE3>1
+R0
+Ika<=z@Ef]U06YbVJNF?9H1
+R1
+R2
+w1708787287
+8C:/Users/USER/OneDrive/Desktop/2,1_file/RippleAdder.v
+FC:/Users/USER/OneDrive/Desktop/2,1_file/RippleAdder.v
+!i122 79
+Z38 L0 1 10
+R4
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/USER/OneDrive/Desktop/2,1_file/RippleAdder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/2,1_file/RippleAdder.v|
+!i113 1
+R6
+R7
+n@ripple@adder
+vrippleCounter
+R31
+!i10b 1
+!s100 ^8WHa]aY]V7XT1j^Am?gh1
+R0
+ImF<OZ]GLon[BJ3h]];?TE0
+R1
+R2
+R32
+R33
+R34
+!i122 288
+R38
+R4
+r1
+!s85 0
+31
+R35
+R36
+R37
+!i113 1
+R6
+R7
+nripple@counter
+vsyn
+!s110 1728441051
+!i10b 1
+!s100 ]P5]o::ED`z00WfbfYn[_1
+R0
+IGk4FSagz9^P0Ombo2^_ll2
+R1
+R2
+w1728441026
+8C:/Users/USER/OneDrive/Desktop/2,1_file/syn.v
+FC:/Users/USER/OneDrive/Desktop/2,1_file/syn.v
+!i122 292
+L0 21 24
+R4
+r1
+!s85 0
+31
+!s108 1728441050.000000
+!s107 C:/Users/USER/OneDrive/Desktop/2,1_file/syn.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/OneDrive/Desktop/2,1_file/syn.v|
+!i113 1
+R6
+R7
+vupdown_counter
+R24
+!i10b 1
+!s100 lkB?0E`R;QcNZkLa3bGnf0
+R0
+IJWR?cQ1;mb0m?_lX_ko3B1
+R1
+R2
+R25
+R26
+R27
+!i122 300
+L0 21 14
+R4
+r1
+!s85 0
+31
+R28
+R29
+R30
+!i113 1
+R6
+R7
+vupdownsim
+R8
+!i10b 1
+!s100 ;<dP:?f`YP?9Lf[To=_^;2
+R0
+ICF9eHo5enXVamdEb5[H@43
+R1
+R2
+w1728394009
+R26
+R27
+!i122 287
+L0 36 18
+R4
+r1
+!s85 0
+31
+R10
+R29
+R30
+!i113 1
+R6
+R7
